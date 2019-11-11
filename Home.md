@@ -1,17 +1,17 @@
 HomePwn is a framework that provides features to audit and pentesting devices that company employees can use in their day-to-day work and inside the same working environment.
 
-
+![00-1](https://user-images.githubusercontent.com/16117276/68569222-e34a7a00-045d-11ea-92a1-904e1ee51961.png)
 
 HomePwn has a modular architecture in which any user can expand the knowledge base about different technologies. Principally it has two different components:
 
 * Discovery modules. These modules provide functionalities related to the discovery stage, regardless of the technology to be used. For example, it can be used to conduct WiFi scans via an adapter in monitor mode, perform discovery of BLE devices, Bluetooth Low-Energy, which other devices are nearby and view their connectivity status, etc. Also, It can be used to discover a home or office IoT services usingprotocols such as SSDP or Simple Service Discovery Protocol and MDNS or Multicast DNS.
 * Specific modules for the technology to be audited. On the other hand, there are specific modules for audited technology. Today, HomePwn can perform auditing tests on technologies such as WiFi, NFC, or BLE. In other words, there are modules for each of these technologies in which different known vulnerabilities or different techniques are implemented to asses the device's security level implemented and communicated with this kind of technologies.
 
-
+![00-2](https://user-images.githubusercontent.com/16117276/68569339-2f95ba00-045e-11ea-90a1-23760c1f58c1.png)
 
 We have developed HomePwn with a modular architecture in order to make it quick and easy to build new modules and features. We have a small file as the root component, which has the role of launching the tool and starting the command parser. The command parser will allocate the tasks into the several functions of the tool as it is described in the image bellow.
 
-
+![00-3](https://user-images.githubusercontent.com/16117276/68569364-3f150300-045e-11ea-8873-2e8dabfd0cfc.png)
 
 The modules folder is divided into different subfolders with the goal of grouping several modules
 by their core functionality. The categories of the modules will be seen in section 2.
